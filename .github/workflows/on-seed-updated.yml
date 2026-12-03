@@ -19,6 +19,7 @@ jobs:
           - TarasMazepa/chess-handicap-slider
           - TarasMazepa/circular-todo
           - TarasMazepa/dart-docker-fastlane
+          - TarasMazepa/fide-players
           - TarasMazepa/github-action-cat
           - TarasMazepa/hivebud
           - TarasMazepa/hivecomb
