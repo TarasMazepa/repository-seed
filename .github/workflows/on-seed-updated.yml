@@ -16,7 +16,6 @@ jobs:
         repository:
           - TarasMazepa/TarasMazepa
           - TarasMazepa/TarasMazepa.github.io
-          - TarasMazepa/chess-data
           - TarasMazepa/chess-handicap-slider
           - TarasMazepa/circular-todo
           - TarasMazepa/dart-docker-fastlane
